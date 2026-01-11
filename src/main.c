@@ -11,7 +11,7 @@ void app_main() {
 
     sensors_update();
 
-    // ..kdflkjf dlskfl
+    // ..
 
     comms_sendData();
 
