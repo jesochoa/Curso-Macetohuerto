@@ -3,20 +3,20 @@
 
 void app_main() {
 
-    system_init();
+  system_init();
 
-    sensor_init();
+  sensors_init();
 
-    for(;;) {
-        
-        sensor_update();
+  for (;;) {
 
-        // ..
+    sensors_update();
 
-        comms_sendData();
-        
-        pump_actuate();
-    
-        system_sleep();
-    }
+    // ..kdflkjf dlskfl
+
+    comms_sendData();
+
+    pump_actuate();
+
+    system_sleep();
+  }
 }
